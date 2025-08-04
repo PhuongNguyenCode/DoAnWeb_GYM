@@ -1,0 +1,249 @@
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.dll.config
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.pdb
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\csc.exe
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\csc.exe.config
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\csc.rsp
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\csi.exe
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\csi.exe.config
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\csi.rsp
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.Managed.Core.targets
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.AppContext.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Collections.Immutable.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Console.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Globalization.Calendars.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.IO.Compression.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.IO.FileSystem.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Net.Http.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Net.Sockets.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Reflection.Metadata.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.ValueTuple.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Xml.XmlDocument.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Xml.XPath.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\vbc.exe
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\vbc.exe.config
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\vbc.rsp
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\VBCSCompiler.exe
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\roslyn\VBCSCompiler.exe.config
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\Antlr3.Runtime.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\Microsoft.Web.Infrastructure.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\Newtonsoft.Json.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Helpers.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Mvc.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Optimization.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Razor.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.WebPages.Deployment.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.WebPages.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.WebPages.Razor.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\WebGrease.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Helpers.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Mvc.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Optimization.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.Razor.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.WebPages.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.WebPages.Deployment.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\System.Web.WebPages.Razor.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\Newtonsoft.Json.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\Antlr3.Runtime.pdb
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.csproj.AssemblyReference.cache
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.csproj.CoreCompileInputs.cache
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\obj\Debug\WEB_GYM_.24077877.Up2Date
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.pdb
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\EntityFramework.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\EntityFramework.SqlServer.dll
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\EntityFramework.xml
+D:\WEB_GYM_CHINH\WEB_GYM_CHINH\bin\EntityFramework.SqlServer.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.dll.config
+D:\App test\UwU\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.pdb
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\csc.exe
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\csc.exe.config
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\csc.rsp
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\csi.exe
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\csi.exe.config
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\csi.rsp
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.Managed.Core.targets
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.AppContext.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Collections.Immutable.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Console.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Globalization.Calendars.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.IO.Compression.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.IO.FileSystem.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Net.Http.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Net.Sockets.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Reflection.Metadata.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.ValueTuple.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Xml.XmlDocument.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Xml.XPath.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\vbc.exe
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\vbc.exe.config
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\vbc.rsp
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\VBCSCompiler.exe
+D:\App test\UwU\WEB_GYM_CHINH\bin\roslyn\VBCSCompiler.exe.config
+D:\App test\UwU\WEB_GYM_CHINH\bin\Antlr3.Runtime.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\EntityFramework.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\EntityFramework.SqlServer.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\Microsoft.Web.Infrastructure.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\Newtonsoft.Json.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Helpers.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Mvc.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Optimization.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Razor.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.WebPages.Deployment.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.WebPages.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.WebPages.Razor.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\WebGrease.dll
+D:\App test\UwU\WEB_GYM_CHINH\bin\EntityFramework.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\EntityFramework.SqlServer.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Helpers.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Mvc.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Optimization.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.Razor.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.WebPages.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.WebPages.Deployment.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\System.Web.WebPages.Razor.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\Newtonsoft.Json.xml
+D:\App test\UwU\WEB_GYM_CHINH\bin\Antlr3.Runtime.pdb
+D:\App test\UwU\WEB_GYM_CHINH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\App test\UwU\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.csproj.AssemblyReference.cache
+D:\App test\UwU\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.csproj.CoreCompileInputs.cache
+D:\App test\UwU\WEB_GYM_CHINH\obj\Debug\WEB_GYM_.24077877.Up2Date
+D:\App test\UwU\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.dll
+D:\App test\UwU\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.pdb
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.dll.config
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\WEB_GYM_CHINH.pdb
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\csc.exe
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\csc.exe.config
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\csc.rsp
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\csi.exe
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\csi.exe.config
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\csi.rsp
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.Managed.Core.targets
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.AppContext.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Collections.Immutable.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Console.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Globalization.Calendars.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.IO.Compression.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.IO.FileSystem.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Net.Http.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Net.Sockets.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Reflection.Metadata.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.ValueTuple.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Xml.XmlDocument.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Xml.XPath.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\vbc.exe
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\vbc.exe.config
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\vbc.rsp
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\VBCSCompiler.exe
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\roslyn\VBCSCompiler.exe.config
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\Antlr3.Runtime.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\EntityFramework.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\EntityFramework.SqlServer.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\Microsoft.Web.Infrastructure.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\Newtonsoft.Json.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Helpers.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Mvc.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Optimization.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Razor.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.WebPages.Deployment.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.WebPages.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.WebPages.Razor.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\WebGrease.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\EntityFramework.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\EntityFramework.SqlServer.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Helpers.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Mvc.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Optimization.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.Razor.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.WebPages.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.WebPages.Deployment.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\System.Web.WebPages.Razor.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\Newtonsoft.Json.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\Antlr3.Runtime.pdb
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.csproj.AssemblyReference.cache
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.csproj.CoreCompileInputs.cache
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\obj\Debug\WEB_GYM_.24077877.Up2Date
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.dll
+D:\web GYYMMMM\Nhóm 11\Nhóm 11\WEB_GYM_CHINH\obj\Debug\WEB_GYM_CHINH.pdb
