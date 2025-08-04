@@ -32,9 +32,8 @@
       <EntityTypeMapping TypeName="DBWebGymModel.CHAMCONG">
         <MappingFragment StoreEntitySet="CHAMCONG">
           <ScalarProperty Name="MaChamCong" ColumnName="MaChamCong" />
-          <ScalarProperty Name="MaChiTiet" ColumnName="MaChiTiet" />
-          <ScalarProperty Name="NgayTap" ColumnName="NgayTap" />
           <ScalarProperty Name="MaDKTV" ColumnName="MaDKTV" />
+          <ScalarProperty Name="NgayTap" ColumnName="NgayTap" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
@@ -72,6 +71,17 @@
           <ScalarProperty Name="MaThanhVien" ColumnName="MaThanhVien" />
           <ScalarProperty Name="MaGoiTap" ColumnName="MaGoiTap" />
           <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DanhGias">
+      <EntityTypeMapping TypeName="DBWebGymModel.DanhGia">
+        <MappingFragment StoreEntitySet="DanhGia">
+          <ScalarProperty Name="MaDanhGia" ColumnName="MaDanhGia" />
+          <ScalarProperty Name="HoTen" ColumnName="HoTen" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="PhanHoi" ColumnName="PhanHoi" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>

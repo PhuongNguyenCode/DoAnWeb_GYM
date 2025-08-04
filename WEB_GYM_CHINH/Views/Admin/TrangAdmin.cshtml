@@ -86,6 +86,51 @@
                 </div>
             </a>
         </div>
+       
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 class="text-center mb-4">Phản Hồi Từ Khách Hàng</h3>
+                <!-- Debug: Kiểm tra số lượng phản hồi -->
+                @{
+                    var danhGiaList = ViewBag.DanhGiaList as System.Collections.Generic.List<WEB_GYM_CHINH.Models.DanhGia>;
+                    <p class="text-center">Số lượng phản hồi: @(danhGiaList != null ? danhGiaList.Count : 0)</p>
+                }
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        @if (ViewBag.DanhGiaList != null && ViewBag.DanhGiaList.Count > 0)
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-bordered table-hover">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th>Họ và Tên</th>
+                                            <th>Email</th>
+                                            <th>Số Điện Thoại</th>
+                                            <th>Lời Nhắn</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in (ViewBag.DanhGiaList as System.Collections.Generic.List<WEB_GYM_CHINH.Models.DanhGia>))
+                                        {
+                                            <tr>
+                                                <td>@item.HoTen</td>
+                                                <td>@item.Email</td>
+                                                <td>@item.SDT</td>
+                                                <td>@item.PhanHoi</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                        else
+                        {
+                            <p class="text-center text-muted">Chưa có phản hồi nào từ khách hàng.</p>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </div>
 

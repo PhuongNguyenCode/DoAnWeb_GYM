@@ -3,7 +3,7 @@
     Layout = "~/Views/Shared/_Home.cshtml";
 }
 <link rel="stylesheet" href="~/Content/LienHe.css" />
-
+@model WEB_GYM_CHINH.Models.LienHeModel
 <main>
     <!-- Social Media Section -->
     <section class="social-section" style="background: linear-gradient(135deg, rgba(45, 45, 45, 0.9), rgba(57, 255, 20, 0.1)); padding: 15px 0; text-align: center;">
@@ -30,21 +30,32 @@
                 <div class="col-md-6">
                     <div class="contact-form neon-card p-4">
                         <h4 class="text-neon-alt">GỬI THÔNG TIN CHO CHÚNG TÔI</h4>
-                        <form>
+                        @if (TempData["SuccessMessage"] != null)
+                        {
+                            <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+                        }
+                        @using (Html.BeginForm("LienHe", "Home", FormMethod.Post, new { @class = "needs-validation", novalidate = "novalidate" }))
+                        {
+                            @Html.AntiForgeryToken()
+                            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
                             <div class="mb-3">
-                                <input type="text" class="form-input" placeholder="Họ và tên" required>
+                                @Html.TextBoxFor(model => model.HoTen, new { @class = "form-input", placeholder = "Họ và tên", required = "required" })
+                                @Html.ValidationMessageFor(model => model.HoTen, "", new { @class = "text-danger" })
                             </div>
                             <div class="mb-3">
-                                <input type="email" class="form-input" placeholder="Email" required>
+                                @Html.TextBoxFor(model => model.Email, new { @class = "form-input", placeholder = "Email", required = "required", type = "email" })
+                                @Html.ValidationMessageFor(model => model.Email, "", new { @class = "text-danger" })
                             </div>
                             <div class="mb-3">
-                                <input type="tel" class="form-input" placeholder="Số điện thoại" required>
+                                @Html.TextBoxFor(model => model.SDT, new { @class = "form-input", placeholder = "Số điện thoại", required = "required", type = "tel" })
+                                @Html.ValidationMessageFor(model => model.SDT, "", new { @class = "text-danger" })
                             </div>
                             <div class="mb-3">
-                                <textarea class="form-input" placeholder="Lời nhắn" rows="4" required></textarea>
+                                @Html.TextAreaFor(model => model.PhanHoi, new { @class = "form-input", placeholder = "Lời nhắn", rows = "4", required = "required" })
+                                @Html.ValidationMessageFor(model => model.PhanHoi, "", new { @class = "text-danger" })
                             </div>
                             <button type="submit" class="btn-neon w-100">GỬI LIÊN HỆ</button>
-                        </form>
+                        }
                     </div>
                 </div>
             </div>
@@ -86,81 +97,86 @@
                                     Phí hội viên: là một khoản chi phí liên quan đến việc khởi tạo và thiết lập tài khoản, quản lý và lưu trữ thông tin khách hàng trên hệ thống. Phí hội viên là một khoản phí không hoàn lại. Khách hàng gia hạn sau khi gói tập hết hạn sẽ phải đóng lại phí này.
                                 </div>
                             </div>
-                            <!-- Quyền lợi khách hàng -->
-                            <div class="accordion-item neon-card">
-                                <h2 class="accordion-header" id="headingThree">
-                                    <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                        3. CHÍNH SÁCH GIÁ
-                                    </button>
-                                </h2>
-                                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#termsAccordion">
-                                    <div class="accordion-body text-white">
-                                        Vào từng thời điểm chúng tôi có thể điều chỉnh giá tập cho phù hợp. Hội viên có quyền chấm dứt tư cách thành viên của mình theo các điều khoản và điều kiện thành viên. Nếu Hội viên không chấm dứt Gói tập trước khi điều chỉnh, mức phí này sẽ được áp dụng cho các hội viên gia hạn và hội viên mới.
-                                        Các chương trình khuyến mãi sẽ được áp dụng tại một số chi nhánh nhất định. Mức giá ưu đãi chúng tôi đưa ra vô cùng hấp dẫn, bạn vui lòng theo dõi Facebook
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Hủy dịch vụ -->
-                            <div class="accordion-item neon-card">
-                                <h2 class="accordion-header" id="headingFour">
-                                    <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                        4. CHẤM DỨT HỢP ĐỒNG
-                                    </button>
-                                </h2>
-                                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#termsAccordion">
-                                    <div class="accordion-body text-white">
-                                        Hội viên có thể chấm dứt Gói tập bất cứ lúc nào.
-                                        The New Gym sẽ không hoàn trả lại bất kỳ chi phí nào trong trường hợp hợp đồng bị chấm dứt.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item neon-card">
-                                <h2 class="accordion-header" id="headingFour">
-                                    <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                        5. NỘI QUY THE NEW GYM
-                                    </button>
-                                </h2>
-                                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#termsAccordion">
-                                    <div class="accordion-body text-white">
-                                        Lời đầu tiên xin chào mừng bạn đến với The New Gym. The New Gym rất vui khi có bạn ở đây với Chúng tôi.
-
-                                        The King Gym hiểu rằng các quy định có thể hơi nhàm chán, nhưng hãy nghĩ về chúng như một phần trong cam kết của The New Gym để giữ an toàn cho bạn trong quá trình tập luyện.
-
-                                        Khuyến khích tham gia các lớp học miễn phí:
-
-                                        The King Gym khuyến khích bạn nên tham gia buổi giới thiệu này để dễ dàng hơn trong việc sử dụng các thiết bị và tận hưởng tất cả tiện ích của The New Gym. Đội ngũ The New Gym thân thiện và chuyên nghiệp luôn sẵn sàng giúp đỡ các bạn.
-                                        Lịch các lớp học miễn phí được cập nhật tại ứng dụng The New Gym.
-                                        Để giữ cho bạn được an toàn khi tập luyện:
-
-                                        Để bảo vệ đôi chân của bạn và hạn chế chán thương trong quá trình vận động, trang phục tập luyện thoải mái và giày thể thao trong suốt quá trình tập luyện là những gì bạn cần phải chuẩn bị.
-                                        Những trang phục như: đồ jeans, bốt, dép xỏ ngón/dép quai hậu hoặc trang phục đi làm đều không phù hợp khi đến phòng tập thể dục: Vì chúng không an toàn hoặc không thiết thực. Hội viên lưu ý cần mặc áo thể thao xuyên suốt quá trình tập luyện.
-                                        Điều cực kỳ quan trọng cần nhớ là bạn không thể sử dụng phòng tập khi đang bị ảnh hưởng bởi các chất kích thích, nó có thể ảnh hưởng đến khả năng tập luyện và sự an toàn của bạn.
-                                        Bạn cũng không nên tham gia bất kỳ hoạt động tập luyện nào có thể gậy hại cho bạn hoặc người khác, như đấu tập, đấm bốc, võ thuật hoặc các hình thước thể thao tiếp xúc mạnh trừ khi tập luyện cùng với các HLV của chúng tôi.
-                                        Bất cứ khi nào bạn không ở trạng thái phù hợp để tập luyện an toàn & hiệu quả thì chúng tôi có thể yêu cầu bạn rời khỏi phòng tập và quay lại khi bạn đã sẵn sàng.
-                                        Để giữ cho tài sản của bạn được an toàn:
-
-                                        Để đảm bảo an toàn, phòng thay đồ chính sẽ được đóng từ 22h00 đến 6h00 hôm sau. Trong thời gian này hội viên có thể sử dụng phòng vệ sinh công cộng và để đồ ở các tủ locker công cộng bên ngoài khu vực tập luyện.
-                                        Sử dụng khăn giấy và dung dịch vệ sinh trong bình xịt để làm sạch thiết bị sau mỗi lần sử dụng.
-                                        Các phòng tập chỉ được sử dụng cho mục đích luyện tập, không sử dụng để ngủ lại qua đêm. Do đó, The New Gym khuyến khích hội viên rời phòng tập khi kết thúc mỗi buổi tập luyện và hẹn gặp lại bạn ở những buổi tập luyện tiếp theo. Một số câu lạc bộ của chúng tôi không mở cửa 24/7 nên bạn hãy đảm bảo mình rời phòng tập trước khi câu lạc bộ đóng cửa.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item neon-card">
-                                <h2 class="accordion-header" id="headingFour">
-                                    <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                        6. ĐIỀU KHOẢN KHÁC
-                                    </button>
-                                </h2>
-                                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#termsAccordion">
-                                    <div class="accordion-body text-white">
-                                        Hội viên phải từ 15 tuổi trở lên, những Hội viên dưới 15 tuổi muốn tham gia phải đăng kí gói tập cùng Huấn Luyện Viên cá nhân.
-                                        Hội viên phải tuân thủ Nội quy phòng tập, thiết bị tập và hành vi tập. Chúng tôi có thể điều chỉnh bảng nội quy này khi cần thiết và sẽ thông báo trước khi sự điều chỉnh này có hiệu lực.
-                                    </div>
+                        </div>
+                        <!-- Quyền lợi khách hàng -->
+                        <div class="accordion-item neon-card">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    3. CHÍNH SÁCH GIÁ
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#termsAccordion">
+                                <div class="accordion-body text-white">
+                                    Vào từng thời điểm chúng tôi có thể điều chỉnh giá tập cho phù hợp. Hội viên có quyền chấm dứt tư cách thành viên của mình theo các điều khoản và điều kiện thành viên. Nếu Hội viên không chấm dứt Gói tập trước khi điều chỉnh, mức phí này sẽ được áp dụng cho các hội viên gia hạn và hội viên mới.
+                                    Các chương trình khuyến mãi sẽ được áp dụng tại một số chi nhánh nhất định. Mức giá ưu đãi chúng tôi đưa ra vô cùng hấp dẫn, bạn vui lòng theo dõi Facebook
                                 </div>
                             </div>
                         </div>
+                        <!-- Hủy dịch vụ -->
+                        <div class="accordion-item neon-card">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    4. CHẤM DỨT HỢP ĐỒNG
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#termsAccordion">
+                                <div class="accordion-body text-white">
+                                    Hội viên có thể chấm dứt Gói tập bất cứ lúc nào.
+                                    The New Gym sẽ không hoàn trả lại bất kỳ chi phí nào trong trường hợp hợp đồng bị chấm dứt.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item neon-card">
+                            <h2 class="accordion-header" id="headingFive">
+                                <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                    5. NỘI QUY THE NEW GYM
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#termsAccordion">
+                                <div class="accordion-body text-white">
+                                    Lời đầu tiên xin chào mừng bạn đến với The New Gym. The New Gym rất vui khi có bạn ở đây với Chúng tôi.
+
+                                    The King Gym hiểu rằng các quy định có thể hơi nhàm chán, nhưng hãy nghĩ về chúng như một phần trong cam kết của The New Gym để giữ an toàn cho bạn trong quá trình tập luyện.
+
+                                    Khuyến khích tham gia các lớp học miễn phí:
+
+                                    The King Gym khuyến khích bạn nên tham gia buổi giới thiệu này để dễ dàng hơn trong việc sử dụng các thiết bị và tận hưởng tất cả tiện ích của The New Gym. Đội ngũ The New Gym thân thiện và chuyên nghiệp luôn sẵn sàng giúp đỡ các bạn.
+                                    Lịch các lớp học miễn phí được cập nhật tại ứng dụng The New Gym.
+                                    Để giữ cho bạn được an toàn khi tập luyện:
+
+                                    Để bảo vệ đôi chân của bạn và hạn chế chấn thương trong quá trình vận động, trang phục tập luyện thoải mái và giày thể thao trong suốt quá trình tập luyện là những gì bạn cần phải chuẩn bị.
+                                    Những trang phục như: đồ jeans, bốt, dép xỏ ngón/dép quai hậu hoặc trang phục đi làm đều không phù hợp khi đến phòng tập thể dục: Vì chúng không an toàn hoặc không thiết thực. Hội viên lưu ý cần mặc áo thể thao xuyên suốt quá trình tập luyện.
+                                    Điều cực kỳ quan trọng cần nhớ là bạn không thể sử dụng phòng tập khi đang bị ảnh hưởng bởi các chất kích thích, nó có thể ảnh hưởng đến khả năng tập luyện và sự an toàn của bạn.
+                                    Bạn cũng không nên tham gia bất kỳ hoạt động tập luyện nào có thể gây hại cho bạn hoặc người khác, như đấu tập, đấm bốc, võ thuật hoặc các hình thức thể thao tiếp xúc mạnh trừ khi tập luyện cùng với các HLV của chúng tôi.
+                                    Bất cứ khi nào bạn không ở trạng thái phù hợp để tập luyện an toàn & hiệu quả thì chúng tôi có thể yêu cầu bạn rời khỏi phòng tập và quay lại khi bạn đã sẵn sàng.
+                                    Để giữ cho tài sản của bạn được an toàn:
+
+                                    Để đảm bảo an toàn, phòng thay đồ chính sẽ được đóng từ 22h00 đến 6h00 hôm sau. Trong thời gian này hội viên có thể sử dụng phòng vệ sinh công cộng và để đồ ở các tủ locker công cộng bên ngoài khu vực tập luyện.
+                                    Sử dụng khăn giấy và dung dịch vệ sinh trong bình xịt để làm sạch thiết bị sau mỗi lần sử dụng.
+                                    Các phòng tập chỉ được sử dụng cho mục đích luyện tập, không sử dụng để ngủ lại qua đêm. Do đó, The New Gym khuyến khích hội viên rời phòng tập khi kết thúc mỗi buổi tập luyện và hẹn gặp lại bạn ở những buổi tập luyện tiếp theo. Một số câu lạc bộ của chúng tôi không mở cửa 24/7 nên bạn hãy đảm bảo mình rời phòng tập trước khi câu lạc bộ đóng cửa.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item neon-card">
+                            <h2 class="accordion-header" id="headingSix">
+                                <button class="accordion-button collapsed text-neon-alt" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                    6. ĐIỀU KHOẢN KHÁC
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#termsAccordion">
+                                <div class="accordion-body text-white">
+                                    Hội viên phải từ 15 tuổi trở lên, những Hội viên dưới 15 tuổi muốn tham gia phải đăng kí gói tập cùng Huấn Luyện Viên cá nhân.
+                                    Hội viên phải tuân thủ Nội quy phòng tập, thiết bị tập và hành vi tập. Chúng tôi có thể điều chỉnh bảng nội quy này khi cần thiết và sẽ thông báo trước khi sự điều chỉnh này có hiệu lực.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 </main>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

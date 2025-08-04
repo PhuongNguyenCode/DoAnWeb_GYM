@@ -1,77 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\",
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|d:\\web gyymmmm\\nh\u00F3m 11\\nh\u00F3m 11\\web_gym_chinh\\views\\chamcong\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\views\\chamcong\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|c:\\users\\asus\\source\\repos\\doanweb_gym\\web_gym_chinh\\views\\shared\\_home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\views\\shared\\_home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\controllers\\chamcongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\controllers\\chamcongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|c:\\users\\asus\\source\\repos\\doanweb_gym\\web_gym_chinh\\models\\lienhemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\lienhemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\views\\thongke_baocao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\views\\thongke_baocao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\web_gym_chinh\\views\\home\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\views\\home\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\views\\admin\\trangadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\views\\admin\\trangadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\models\\thongke_baocaoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\thongke_baocaoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\controllers\\thongke_baocaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\controllers\\thongke_baocaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\models\\baocao_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\baocao_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\models\\goitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\goitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\models\\dk_thanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\dk_thanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\models\\loaigoitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\loaigoitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\controllers\\goitapscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\controllers\\goitapscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\controllers\\dk_thanhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\controllers\\dk_thanhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\web_gym_chinh\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\web_gym_chinh\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\web_gym_chinh\\views\\admin\\trangadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\views\\admin\\trangadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WEB_GYM_CHINH\\WEB_GYM_CHINH\\Controllers\\CHAMCONGController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|c:\\users\\asus\\source\\repos\\doanweb_gym\\web_gym_chinh\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D1D82BC-7507-44C9-A768-03D6BA903967}|WEB_GYM_CHINH\\WEB_GYM_CHINH.csproj|solutionrelative:web_gym_chinh\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -81,223 +34,85 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ThongKe_BaoCaoViewModel.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\ThongKe_BaoCaoViewModel.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\ThongKe_BaoCaoViewModel.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\ThongKe_BaoCaoViewModel.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Models\\ThongKe_BaoCaoViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T06:44:56.841Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TrangAdmin.cshtml",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
-              "ViewState": "AgIAADcAAAAAAAAAAAAowFMAAAA2AAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "_Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Views\\Shared\\_Home.cshtml",
+              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Views\\Shared\\_Home.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Views\\Shared\\_Home.cshtml",
+              "RelativeToolTip": "WEB_GYM_CHINH\\Views\\Shared\\_Home.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAD4AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-01T15:38:53.476Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "THANHTOAN.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\THANHTOAN.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\THANHTOAN.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\THANHTOAN.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Models\\THANHTOAN.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T07:49:49.736Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "GOITAP.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\GOITAP.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\GOITAP.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\GOITAP.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Models\\GOITAP.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T07:50:04.265Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "LOAIGOITAP.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\LOAIGOITAP.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\LOAIGOITAP.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\LOAIGOITAP.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Models\\LOAIGOITAP.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T07:50:13.579Z"
+              "WhenOpened": "2025-08-04T18:38:38.827Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ChamCongController.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\ChamCongController.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Controllers\\ChamCongController.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\ChamCongController.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Controllers\\ChamCongController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Title": "LienHeModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Models\\LienHeModel.cs",
+              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\LienHeModel.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Models\\LienHeModel.cs",
+              "RelativeToolTip": "WEB_GYM_CHINH\\Models\\LienHeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T06:42:39.856Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Views\\CHAMCONG\\Create.cshtml",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Views\\CHAMCONG\\Create.cshtml",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Views\\CHAMCONG\\Create.cshtml",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Views\\CHAMCONG\\Create.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-01T16:10:35.416Z",
+              "WhenOpened": "2025-08-04T18:33:36.878Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BAOCAO_THONGKE.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\BAOCAO_THONGKE.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\BAOCAO_THONGKE.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\BAOCAO_THONGKE.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Models\\BAOCAO_THONGKE.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T07:16:47.62Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Views\\ThongKe_BaoCao\\Index.cshtml",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Views\\ThongKe_BaoCao\\Index.cshtml",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Views\\ThongKe_BaoCao\\Index.cshtml",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Views\\ThongKe_BaoCao\\Index.cshtml",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAYwCAAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-03T06:48:45.044Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ThongKe_BaoCaoController.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\ThongKe_BaoCaoController.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Controllers\\ThongKe_BaoCaoController.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\ThongKe_BaoCaoController.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Controllers\\ThongKe_BaoCaoController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBEAAABiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T16:08:58.527Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "DK_THANHVIEN.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\DK_THANHVIEN.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\DK_THANHVIEN.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\DK_THANHVIEN.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Models\\DK_THANHVIEN.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwCYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T07:36:48.852Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "AdminController.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Controllers\\AdminController.cs",
               "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Controllers\\AdminController.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Controllers\\AdminController.cs",
               "RelativeToolTip": "WEB_GYM_CHINH\\Controllers\\AdminController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T06:41:55.615Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "GOITAPsController.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\GOITAPsController.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Controllers\\GOITAPsController.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\GOITAPsController.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Controllers\\GOITAPsController.cs",
-              "ViewState": "AgIAAHkAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T06:42:04.1Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Model1.edmx [Diagram1]",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Models\\Model1.edmx",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Models\\Model1.edmx",
-              "ToolTip": "D:\\App test\\UwU\\WEB_GYM_CHINH\\Models\\Model1.edmx [Diagram1]",
-              "RelativeToolTip": "..\\..\\..\\App test\\UwU\\WEB_GYM_CHINH\\Models\\Model1.edmx [Diagram1]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
-              "WhenOpened": "2025-08-03T06:41:18.784Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "DK_THANHVIENController.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\DK_THANHVIENController.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Controllers\\DK_THANHVIENController.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\DK_THANHVIENController.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Controllers\\DK_THANHVIENController.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAA2wIQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-26T15:55:53.973Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T06:42:03.391Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Web.config",
-              "DocumentMoniker": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Web.config",
-              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Web.config",
-              "ToolTip": "D:\\web GYYMMMM\\Nh\u00F3m 11\\Nh\u00F3m 11\\WEB_GYM_CHINH\\Web.config",
-              "RelativeToolTip": "WEB_GYM_CHINH\\Web.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-08-03T06:39:53.143Z",
+              "WhenOpened": "2025-08-04T18:21:27.69Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "CHAMCONGController.cs",
-              "DocumentMoniker": "D:\\WEB_GYM_CHINH\\WEB_GYM_CHINH\\Controllers\\CHAMCONGController.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\WEB_GYM_CHINH\\WEB_GYM_CHINH\\Controllers\\CHAMCONGController.cs",
-              "ToolTip": "D:\\WEB_GYM_CHINH\\WEB_GYM_CHINH\\Controllers\\CHAMCONGController.cs",
-              "RelativeToolTip": "..\\..\\..\\WEB_GYM_CHINH\\WEB_GYM_CHINH\\Controllers\\CHAMCONGController.cs",
+              "DocumentIndex": 4,
+              "Title": "TrangAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
+              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
+              "RelativeToolTip": "WEB_GYM_CHINH\\Views\\Admin\\TrangAdmin.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAswIQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T15:38:53.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WEB_GYM_CHINH\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAwFYAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T16:10:07.647Z"
+              "WhenOpened": "2025-08-03T06:42:03.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LienHe.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Views\\Home\\LienHe.cshtml",
+              "RelativeDocumentMoniker": "WEB_GYM_CHINH\\Views\\Home\\LienHe.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\DoAnWeb_GYM\\WEB_GYM_CHINH\\Views\\Home\\LienHe.cshtml",
+              "RelativeToolTip": "WEB_GYM_CHINH\\Views\\Home\\LienHe.cshtml",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAswLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T16:57:08.6Z",
+              "EditorCaption": ""
             }
           ]
         }

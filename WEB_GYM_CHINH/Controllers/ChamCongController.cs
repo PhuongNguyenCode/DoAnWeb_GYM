@@ -97,9 +97,7 @@ namespace WEB_GYM_CHINH.Controllers
     {
         d.MaDKTV,
         ThongTin = d.HoTen + " - Gói: " + d.GOITAP.TenGoiTap + " (" +
-                   ((DateTime)d.NgayBatDau).ToString("dd/MM/yyyy") + " - " +
-                   ((DateTime)d.NgayKetThuc).ToString("dd/MM/yyyy") + ")"
-    }).ToList();
+                   ((DateTime)d.NgayBatDau).ToString("dd/MM/yyyy") + " - " + ((DateTime)d.NgayKetThuc).ToString("dd/MM/yyyy") + ")"}).ToList();
 
 
             ViewBag.MaDKTV = new SelectList(dkThanhVienList, "MaDKTV", "ThongTin", chamCong.MaDKTV);
@@ -107,7 +105,7 @@ namespace WEB_GYM_CHINH.Controllers
         }
 
         // GET: Chấm công cho 1 gói cụ thể
-      
+      /*
 
         // POST: Chấm công ngày hôm nay
         [HttpPost]
@@ -144,5 +142,6 @@ namespace WEB_GYM_CHINH.Controllers
 
             return RedirectToAction("Index", new { maChiTiet });
         }
+      */
     }
 }

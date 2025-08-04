@@ -30,9 +30,8 @@
       <PropertyRef Name="MaChamCong" />
     </Key>
     <Property Name="MaChamCong" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-    <Property Name="MaChiTiet" Type="int" Nullable="false" />
+    <Property Name="MaDKTV" Type="int" Nullable="false" />
     <Property Name="NgayTap" Type="date" Nullable="false" />
-    <Property Name="MaDKTV" Type="int" />
   </EntityType>
   <EntityType Name="CHONDICHVU">
     <Key>
@@ -67,6 +66,16 @@
     <Property Name="MaThanhVien" Type="int" Nullable="false" />
     <Property Name="MaGoiTap" Type="int" Nullable="false" />
     <Property Name="TrangThai" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="DanhGia">
+    <Key>
+      <PropertyRef Name="MaDanhGia" />
+    </Key>
+    <Property Name="MaDanhGia" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="HoTen" Type="nvarchar" MaxLength="40" />
+    <Property Name="Email" Type="nvarchar" MaxLength="40" />
+    <Property Name="SDT" Type="int" />
+    <Property Name="PhanHoi" Type="nvarchar(max)" />
   </EntityType>
   <EntityType Name="DK_THANHVIEN">
     <Key>
@@ -162,7 +171,7 @@
     <Property Name="TrangThai" Type="nvarchar" MaxLength="20" />
     <Property Name="MaPhongTap" Type="int" />
   </EntityType>
-  <Association Name="FK__CT_DANGKY__MaDan__4BAC3F29">
+  <Association Name="FK__CT_DANGKY__MaDan__4D94879B">
     <End Role="DANGKYGOI" Type="Self.DANGKYGOI" Multiplicity="0..1" />
     <End Role="CT_DANGKYGOI" Type="Self.CT_DANGKYGOI" Multiplicity="*" />
     <ReferentialConstraint>
@@ -174,7 +183,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__DANGKYGOI__MaGoi__48CFD27E">
+  <Association Name="FK__DANGKYGOI__MaGoi__4AB81AF0">
     <End Role="GOITAP" Type="Self.GOITAP" Multiplicity="1" />
     <End Role="DANGKYGOI" Type="Self.DANGKYGOI" Multiplicity="*" />
     <ReferentialConstraint>
@@ -186,7 +195,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__DANGKYGOI__MaTha__47DBAE45">
+  <Association Name="FK__DANGKYGOI__MaTha__49C3F6B7">
     <End Role="THANHVIEN" Type="Self.THANHVIEN" Multiplicity="1" />
     <End Role="DANGKYGOI" Type="Self.DANGKYGOI" Multiplicity="*" />
     <ReferentialConstraint>
@@ -198,7 +207,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__DK_THANHV__MaGoi__619B8048">
+  <Association Name="FK__DK_THANHV__MaGoi__5FB337D6">
     <End Role="GOITAP" Type="Self.GOITAP" Multiplicity="1" />
     <End Role="DK_THANHVIEN" Type="Self.DK_THANHVIEN" Multiplicity="*" />
     <ReferentialConstraint>
@@ -210,7 +219,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__GOITAP__MaLoaiGo__44FF419A">
+  <Association Name="FK__GOITAP__MaLoaiGo__46E78A0C">
     <End Role="LOAIGOITAP" Type="Self.LOAIGOITAP" Multiplicity="0..1" />
     <End Role="GOITAP" Type="Self.GOITAP" Multiplicity="*" />
     <ReferentialConstraint>
@@ -222,7 +231,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__LICHTAP__MaHLV__5629CD9C">
+  <Association Name="FK__LICHTAP__MaHLV__5812160E">
     <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="1" />
     <End Role="LICHTAP" Type="Self.LICHTAP" Multiplicity="*" />
     <ReferentialConstraint>
@@ -234,7 +243,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__NHANVIEN__MaPhon__534D60F1">
+  <Association Name="FK__NHANVIEN__MaPhon__5535A963">
     <End Role="PHONGTAP" Type="Self.PHONGTAP" Multiplicity="0..1" />
     <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="*" />
     <ReferentialConstraint>
@@ -246,7 +255,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__THANHTOAN__MaDan__4F7CD00D">
+  <Association Name="FK__THANHTOAN__MaDan__5165187F">
     <End Role="DANGKYGOI" Type="Self.DANGKYGOI" Multiplicity="1" />
     <End Role="THANHTOAN" Type="Self.THANHTOAN" Multiplicity="*" />
     <ReferentialConstraint>
@@ -258,7 +267,7 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK__THANHVIEN__MaPho__4222D4EF">
+  <Association Name="FK__THANHVIEN__MaPho__440B1D61">
     <End Role="PHONGTAP" Type="Self.PHONGTAP" Multiplicity="0..1" />
     <End Role="THANHVIEN" Type="Self.THANHVIEN" Multiplicity="*" />
     <ReferentialConstraint>
@@ -271,7 +280,7 @@
     </ReferentialConstraint>
   </Association>
   <Association Name="FK_CHAMCONG_DK_THANHVIEN">
-    <End Role="DK_THANHVIEN" Type="Self.DK_THANHVIEN" Multiplicity="0..1" />
+    <End Role="DK_THANHVIEN" Type="Self.DK_THANHVIEN" Multiplicity="1" />
     <End Role="CHAMCONG" Type="Self.CHAMCONG" Multiplicity="*" />
     <ReferentialConstraint>
       <Principal Role="DK_THANHVIEN">
@@ -301,6 +310,7 @@
     <EntitySet Name="CHONDICHVU" EntityType="Self.CHONDICHVU" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="CT_DANGKYGOI" EntityType="Self.CT_DANGKYGOI" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="DANGKYGOI" EntityType="Self.DANGKYGOI" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DanhGia" EntityType="Self.DanhGia" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="DK_THANHVIEN" EntityType="Self.DK_THANHVIEN" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="GOITAP" EntityType="Self.GOITAP" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="LICHTAP" EntityType="Self.LICHTAP" Schema="dbo" store:Type="Tables" />
@@ -309,39 +319,39 @@
     <EntitySet Name="PHONGTAP" EntityType="Self.PHONGTAP" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="THANHTOAN" EntityType="Self.THANHTOAN" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="THANHVIEN" EntityType="Self.THANHVIEN" Schema="dbo" store:Type="Tables" />
-    <AssociationSet Name="FK__CT_DANGKY__MaDan__4BAC3F29" Association="Self.FK__CT_DANGKY__MaDan__4BAC3F29">
+    <AssociationSet Name="FK__CT_DANGKY__MaDan__4D94879B" Association="Self.FK__CT_DANGKY__MaDan__4D94879B">
       <End Role="DANGKYGOI" EntitySet="DANGKYGOI" />
       <End Role="CT_DANGKYGOI" EntitySet="CT_DANGKYGOI" />
     </AssociationSet>
-    <AssociationSet Name="FK__DANGKYGOI__MaGoi__48CFD27E" Association="Self.FK__DANGKYGOI__MaGoi__48CFD27E">
+    <AssociationSet Name="FK__DANGKYGOI__MaGoi__4AB81AF0" Association="Self.FK__DANGKYGOI__MaGoi__4AB81AF0">
       <End Role="GOITAP" EntitySet="GOITAP" />
       <End Role="DANGKYGOI" EntitySet="DANGKYGOI" />
     </AssociationSet>
-    <AssociationSet Name="FK__DANGKYGOI__MaTha__47DBAE45" Association="Self.FK__DANGKYGOI__MaTha__47DBAE45">
+    <AssociationSet Name="FK__DANGKYGOI__MaTha__49C3F6B7" Association="Self.FK__DANGKYGOI__MaTha__49C3F6B7">
       <End Role="THANHVIEN" EntitySet="THANHVIEN" />
       <End Role="DANGKYGOI" EntitySet="DANGKYGOI" />
     </AssociationSet>
-    <AssociationSet Name="FK__DK_THANHV__MaGoi__619B8048" Association="Self.FK__DK_THANHV__MaGoi__619B8048">
+    <AssociationSet Name="FK__DK_THANHV__MaGoi__5FB337D6" Association="Self.FK__DK_THANHV__MaGoi__5FB337D6">
       <End Role="GOITAP" EntitySet="GOITAP" />
       <End Role="DK_THANHVIEN" EntitySet="DK_THANHVIEN" />
     </AssociationSet>
-    <AssociationSet Name="FK__GOITAP__MaLoaiGo__44FF419A" Association="Self.FK__GOITAP__MaLoaiGo__44FF419A">
+    <AssociationSet Name="FK__GOITAP__MaLoaiGo__46E78A0C" Association="Self.FK__GOITAP__MaLoaiGo__46E78A0C">
       <End Role="LOAIGOITAP" EntitySet="LOAIGOITAP" />
       <End Role="GOITAP" EntitySet="GOITAP" />
     </AssociationSet>
-    <AssociationSet Name="FK__LICHTAP__MaHLV__5629CD9C" Association="Self.FK__LICHTAP__MaHLV__5629CD9C">
+    <AssociationSet Name="FK__LICHTAP__MaHLV__5812160E" Association="Self.FK__LICHTAP__MaHLV__5812160E">
       <End Role="NHANVIEN" EntitySet="NHANVIEN" />
       <End Role="LICHTAP" EntitySet="LICHTAP" />
     </AssociationSet>
-    <AssociationSet Name="FK__NHANVIEN__MaPhon__534D60F1" Association="Self.FK__NHANVIEN__MaPhon__534D60F1">
+    <AssociationSet Name="FK__NHANVIEN__MaPhon__5535A963" Association="Self.FK__NHANVIEN__MaPhon__5535A963">
       <End Role="PHONGTAP" EntitySet="PHONGTAP" />
       <End Role="NHANVIEN" EntitySet="NHANVIEN" />
     </AssociationSet>
-    <AssociationSet Name="FK__THANHTOAN__MaDan__4F7CD00D" Association="Self.FK__THANHTOAN__MaDan__4F7CD00D">
+    <AssociationSet Name="FK__THANHTOAN__MaDan__5165187F" Association="Self.FK__THANHTOAN__MaDan__5165187F">
       <End Role="DANGKYGOI" EntitySet="DANGKYGOI" />
       <End Role="THANHTOAN" EntitySet="THANHTOAN" />
     </AssociationSet>
-    <AssociationSet Name="FK__THANHVIEN__MaPho__4222D4EF" Association="Self.FK__THANHVIEN__MaPho__4222D4EF">
+    <AssociationSet Name="FK__THANHVIEN__MaPho__440B1D61" Association="Self.FK__THANHVIEN__MaPho__440B1D61">
       <End Role="PHONGTAP" EntitySet="PHONGTAP" />
       <End Role="THANHVIEN" EntitySet="THANHVIEN" />
     </AssociationSet>

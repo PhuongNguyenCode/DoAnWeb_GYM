@@ -15,9 +15,8 @@ namespace WEB_GYM_CHINH.Models
     public partial class CHAMCONG
     {
         public int MaChamCong { get; set; }
-        public int MaChiTiet { get; set; }
+        public int MaDKTV { get; set; }
         public System.DateTime NgayTap { get; set; }
-        public Nullable<int> MaDKTV { get; set; }
     
         public virtual DK_THANHVIEN DK_THANHVIEN { get; set; }
     }

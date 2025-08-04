@@ -31,6 +31,7 @@ namespace WEB_GYM_CHINH.Models
         public virtual DbSet<CHONDICHVU> CHONDICHVUs { get; set; }
         public virtual DbSet<CT_DANGKYGOI> CT_DANGKYGOI { get; set; }
         public virtual DbSet<DANGKYGOI> DANGKYGOIs { get; set; }
+        public virtual DbSet<DanhGia> DanhGias { get; set; }
         public virtual DbSet<DK_THANHVIEN> DK_THANHVIEN { get; set; }
         public virtual DbSet<GOITAP> GOITAPs { get; set; }
         public virtual DbSet<LICHTAP> LICHTAPs { get; set; }
